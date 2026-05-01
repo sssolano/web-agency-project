@@ -1,0 +1,26 @@
+body {
+    background-image: url("img/faded-office.png");
+    font-family: "Open Sans", sans-serif;
+}
+
+#main {
+    display: block;
+    margin: 200px 100px;
+    width: 900px;
+}
+
+#title {
+    color: #020202;
+    font-size: 80px;
+}
+
+.text {
+    font-size: 30px;
+    
+}
+
+#btn {
+    border: none;
+    color: white;
+    background-color: #0ea5e9;
+}
